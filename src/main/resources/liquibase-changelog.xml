@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                   http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.2.xsd">
+
+    <include file="/db/changelog/V1_create_user.sql"/>
+    <include file="/db/changelog/V2_create_question.sql"/>
+    <include file="/db/changelog/V3_create_game.sql"/>
+    <include file="/db/changelog/V4_create_achievement.sql"/>
+    <include file="/db/changelog/V5_create_achievement_user.sql"/>
+    <include file="/db/changelog/V6_add_admin.sql"/>
+    <include file="/db/changelog/V7_create_refresh_token.sql"/>
+    <include file="/db/changelog/V8_create_procedure_for_select_questions.sql"/>
+    <include file="/db/changelog/V9_create_procedure_for_change_question.sql"/>
+</databaseChangeLog>

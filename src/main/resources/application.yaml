@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/game
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: validate
+  liquibase:
+    change-log: liquibase-changelog.xml
+
+game:
+  jwtSecret: sedcfvgbhjnftrvgbhjnrdfgvbhjnmkesdrfvgbhnjmnhgvfdesdcfvgbhnmbgvfcdswsedfvgbhnjbgfrdfvgbhnbgvdcecfgbnvcxsdvbvcdxscvcxdcvbvcdfvb
+  jwtExpiration: 6000000
+  jwtRefreshExpiration: 86400000
